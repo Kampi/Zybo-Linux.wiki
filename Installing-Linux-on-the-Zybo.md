@@ -1,0 +1,1 @@
+The following guide will help you install Linux on the zybo from Digilent.
