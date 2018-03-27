@@ -1,0 +1,1 @@
+The following guide will help you get started with your freshly linux for your zynq device.
