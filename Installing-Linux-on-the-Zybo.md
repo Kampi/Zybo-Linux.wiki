@@ -20,3 +20,5 @@ $ source Build.sh -install
 8. Export that bitstream to the SDK
 
 ## Build the device tree
+
+## Prepare the SD-Card
