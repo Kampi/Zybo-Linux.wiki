@@ -18,3 +18,5 @@ $ source Build.sh -install
 6. Create the HDL Wrapper
 7. Generate a bitstream
 8. Export that bitstream to the SDK
+
+## Build the device tree
