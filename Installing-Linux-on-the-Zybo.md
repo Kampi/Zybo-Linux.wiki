@@ -33,7 +33,7 @@ $ source Build.sh -install
 
 ![](http://kampis-elektroecke.de/wp-content/uploads/2018/03/ZyboLinux3.png)
 
-6. Import the `Bootargs.dts` from the `DeviceTree` folder into the created device tree folder
+6. Import the `Bootargs.dts` from the `DeviceTree` folder into the created device tree folder (imported as a link in the example project)
 
 ## Build the boot files
 Go to the base directory and source the build script with `compile` option
