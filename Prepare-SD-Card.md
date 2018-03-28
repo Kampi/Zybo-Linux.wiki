@@ -15,7 +15,7 @@ Disk /dev/sdb doesn't contain a valid partition table
 ```
 3. Calculate the new cylinder size  
 ```
-cylinders = <size> / 8225280
+cylinders = <size> / 8225280 = 980
       with <size> = 8068792320 
 ```  
 4. Start the `fdisk` tool  
