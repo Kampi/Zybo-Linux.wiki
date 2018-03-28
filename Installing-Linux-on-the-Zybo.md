@@ -29,7 +29,7 @@ $ source Build.sh -install
 
 3. Go to `New` and add a new `Board Support Package`
 4. Choose `device_tree` in `Board Support Package OS` and click `Finish`
-5. Open `device_tree` in the `Board Support Package Settings` Window and choose 2017.1 for `kernel_version`. Finish with `OK`
+5. Open `device_tree` in the `Board Support Package Settings` Window and choose `2017.1` for `kernel_version`. Finish with `OK`
 
 ![](http://kampis-elektroecke.de/wp-content/uploads/2018/03/ZyboLinux3.png)
 
