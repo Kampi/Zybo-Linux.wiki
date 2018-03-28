@@ -20,6 +20,14 @@ $ source Build.sh -install
 8. Export that bitstream to the SDK
 
 ## Build the device tree
+1. Open the Xilinx SDK
+2. Go to `Xilinx Tools -> Repositories`, add the device tree folder to `Local Repositories` and close it with `OK`
+![](http://kampis-elektroecke.de/wp-content/uploads/2018/03/ZyboLinux2.png)
+3. Go to `New` and add a new `Board Support Package`
+4. Choose `device_tree` in `Board Support Package OS` and click `Finish`
+5. Open `device_tree` in the `Board Support Package Settings` Window and choose 2017.1 for `kernel_version`. Finish with `OK`
+![](http://kampis-elektroecke.de/wp-content/uploads/2018/03/ZyboLinux3.png)
+6. Import the `Bootargs.dts` from the `DeviceTree` folder into the created device tree folder
 
 ## Prepare the SD-Card
 1. Insert the SD-Card and get the label (i. e. sdb)
