@@ -35,6 +35,12 @@ $ source Build.sh -install
 
 6. Import the `Bootargs.dts` from the `DeviceTree` folder into the created device tree folder
 
+## Build the boot files
+Go to the base directory and source the build script with `compile` option
+```
+$ source Build.sh -compile
+```
+
 ## Prepare the SD-Card
 1. Insert the SD-Card and get the label (i. e. sdb)
 2. Get the SD-Card size 
