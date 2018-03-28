@@ -1,10 +1,9 @@
 Follow these instructions to create an SD-Card for your Zybo Linux.
 
 1. Insert the SD-Card and get the label (i. e. sdb)
-2. Get the SD-Card size 
+2. Get the SD-Card size  
+`$ sudo fdisk -l /dev/sdb`
 ``` 
-$ sudo fdisk -l /dev/sdb`
-
 Disk /dev/sdb: 8068 MB, 8068792320 bytes
 249 heads, 62 sectors/track, 1020 cylinders, total 15759360 sectors
 Units = sectors of 1 * 512 = 512 bytes
@@ -20,9 +19,7 @@ cylinders = <size> / 8225280
       with <size> = 8068792320 
 ```  
 4. Start the `fdisk` tool  
-```
-$ sudo fdisk /dev/sdb
-```
+`$ sudo fdisk /dev/sdb`
 5. Configure sectors
 ```
 Command (m for help): x
@@ -76,10 +73,8 @@ Hex code (type L to list codes): 83
 Command (m for help): w
 The partition table has been altered!
 ```
-9. Format the partitions
-```
-$ sudo mkfs.vfat -F 32 -n boot /dev/sdb1
-$ sudo mkfs.ext4 -L root /dev/sdb2
-```
+9. Format the partitions  
+`$ sudo mkfs.vfat -F 32 -n boot /dev/sdb1`  
+`$ sudo mkfs.ext4 -L root /dev/sdb2`  
 
 Please see [Xilinx Wiki](http://www.wiki.xilinx.com/Prepare+Boot+Medium) for more information.
