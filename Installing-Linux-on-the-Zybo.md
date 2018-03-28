@@ -12,7 +12,9 @@ $ source Build.sh -install
 1. Launch Vivado and create a new project. 
 2. Choose the `Zybo` or the `xc7z010clg400-1` as the part.
 3. Create a new block design with a processing system and a system reset. Use `Run Block Automation` for assistance.
+
 ![](http://kampis-elektroecke.de/wp-content/uploads/2018/03/ProcessingSystem.png)
+
 4. Use the file `Zybo.xml` inside the `Vivado` directory to configure the Processing System
 5. Add additional hardware
 6. Create the HDL Wrapper
@@ -22,11 +24,15 @@ $ source Build.sh -install
 ## Build the device tree
 1. Open the Xilinx SDK
 2. Go to `Xilinx Tools -> Repositories`, add the device tree folder to `Local Repositories` and close it with `OK`
+
 ![](http://kampis-elektroecke.de/wp-content/uploads/2018/03/ZyboLinux2.png)
+
 3. Go to `New` and add a new `Board Support Package`
 4. Choose `device_tree` in `Board Support Package OS` and click `Finish`
 5. Open `device_tree` in the `Board Support Package Settings` Window and choose 2017.1 for `kernel_version`. Finish with `OK`
+
 ![](http://kampis-elektroecke.de/wp-content/uploads/2018/03/ZyboLinux3.png)
+
 6. Import the `Bootargs.dts` from the `DeviceTree` folder into the created device tree folder
 
 ## Prepare the SD-Card
