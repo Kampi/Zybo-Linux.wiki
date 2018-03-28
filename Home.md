@@ -10,4 +10,5 @@ Navigate to the `Zybo-Linux` directory and run
 $ sudo chmod +x Build.sh
 $ ./Build.sh -example
 ```
-Please check if you have write permissions for the `root` and `boot` partition of your SD-Card
+Please check if you have write permissions for the `root` and `boot` partition of your SD-Card.
+The default login is `root` without a password.
