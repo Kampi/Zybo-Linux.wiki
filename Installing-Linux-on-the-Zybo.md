@@ -40,6 +40,10 @@ Go to the base directory and source the build script with `compile` option
 ```
 $ source Build.sh -compile
 ```
+The script creates
+- BOOT.bin
+- uImage
+- devicetree.dtb
 
 ## Prepare the SD-Card
 1. Insert the SD-Card and get the label (i. e. sdb)
