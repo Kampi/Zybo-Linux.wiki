@@ -5,7 +5,7 @@
 
 [[Prepare SD-Card]]  
 
-[[Installing Linux on the Zybo]]
+[[Installing basic Linux on the Zybo]]
 
 [[Getting started]]
 
