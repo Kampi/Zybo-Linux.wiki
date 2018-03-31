@@ -8,3 +8,5 @@
 [[Installing Linux on the Zybo]]
 
 [[Getting started]]
+
+[[Troubleshooting]]
