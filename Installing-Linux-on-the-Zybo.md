@@ -44,3 +44,20 @@ The script creates
 - BOOT.bin
 - uImage
 - devicetree.dtb
+
+## Booting up Linux
+If the script finished successful and all files got generated, copy them into the `boot` partition of your [prepared](https://github.com/Kampi/Zybo-Linux/wiki/Prepare-SD-Card) SD-Card.  
+```
+$ cp build/BOOT.bin <SD-Card>/boot/BOOT.bin
+$ cp build/devicetree.dtb <SD-Card>/boot/devicetree.dtb
+$ cp build/uImage <SD-Card>/boot/uImage
+```
+Now copy the root filesystem to the SD-Card
+```
+$ tar -xvzf rootfs/core-image-minimal-dev.tar.gz -C <SD-Card>/root/
+```
+You also can use the `uEnv.txt` file to configure u-boot
+```
+$ cp build/uEnv.txt <SD-Card>/boot/uEnv.txt 
+```
+Place the jumper for the Boot option on the Zybo at the left position to enable the boot from SD-Card and power up your Zybo. Your Linux should boot now!
