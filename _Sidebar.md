@@ -5,7 +5,7 @@
 
 [[Prepare SD-Card]]  
 
-[[Install a basic Linux OS]]
+[[Create a basic Linux system]]
 
 [[Getting started]]
 
