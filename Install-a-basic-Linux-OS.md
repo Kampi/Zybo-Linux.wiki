@@ -9,6 +9,11 @@ $ source Build.sh -install
 ```
 
 ## Create system design
+### Using the Tcl script
+1. Launch Vivado
+2. Open the Tcl Console and navigate to the Tcl directory
+3. Use `source ZyboLinux.tcl` in Tcl Console
+### From scratch
 1. Launch Vivado and create a new project. 
 2. Choose the `Zybo` or the `xc7z010clg400-1` as part.
 3. Create a new block design with a processing system and a system reset. Use `Run Block Automation` for assistance.
