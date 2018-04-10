@@ -1,5 +1,5 @@
 # Overview
-[[Home]]
+#[[Home]]
 
 [[Use Yocto to create the SDK]]  
 
