@@ -1,12 +1,12 @@
 # Overview
-#[[Home]]
+### [[Home]]
 
-[[Use Yocto to create the SDK]]  
+### [[Use Yocto to create the SDK]]  
 
-[[Prepare SD-Card]]  
+### [[Prepare SD-Card]]  
 
-[[Create a basic Linux system]]
+### [[Create a basic Linux system]]
 
-[[Getting started]]
+### [[Getting started]]
 
-[[Troubleshooting]]
+### [[Troubleshooting]]
