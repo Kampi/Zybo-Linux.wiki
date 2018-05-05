@@ -26,7 +26,7 @@ $ Zynq HelloWorld.c -o HelloWorld
 ```
 $ scp HelloWorld root@<IP>:/home/root
 ```
-4. Change the shell to your Zybo and run it
+4. Change to your Zybo and run the programm
 ```
 root@Zybo:/# /home/root/HelloWorld
 Hello World from Zybo!
