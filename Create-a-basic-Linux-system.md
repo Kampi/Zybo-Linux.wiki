@@ -13,7 +13,7 @@ If you install all packages before simply run
 ```
 $ source Build.sh 
 ```
-to set up the build environment.
+to configure the build environment.
 
 ## Create system design
 ### Using the Tcl script
