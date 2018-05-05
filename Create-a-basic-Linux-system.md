@@ -8,6 +8,13 @@ $ sudo chmod +x Build.sh
 $ source Build.sh -install
 ```
 
+If you install all packages before simply run
+
+```
+$ source Build.sh 
+```
+to set up the build environment.
+
 ## Create system design
 ### Using the Tcl script
 1. Launch Vivado
