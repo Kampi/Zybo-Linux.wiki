@@ -5,7 +5,7 @@ This page contains information related to running Linux on the Zynq 7000 series 
 ## Run example project
 Please use [these](https://github.com/Kampi/Zybo-Linux/wiki/Prepare-SD-Card) instructions to create an SD-Card for running Linux on the Zybo.
 
-Navigate to the `Zybo-Linux` directory and run
+Navigate to `Zybo-Linux` and run
 ```
 $ sudo chmod +x Build.sh
 $ ./Build.sh -example
