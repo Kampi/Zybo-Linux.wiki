@@ -31,4 +31,3 @@ $ scp HelloWorld root@<IP>:/home/root
 root@Zybo:/# /home/root/HelloWorld
 Hello World from Zybo!
 ```
-```
