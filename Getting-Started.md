@@ -14,7 +14,7 @@ $ ./Build.sh
 
 an environment variable, called `Zynq` is created. This variable contains the path of the cross-compiler.     
    
-1. First, change the directory to the `Hello-World` example
+1. Change the directory to the `Hello-World` example
 ```
 $ cd Software/HelloWorld
 ```
