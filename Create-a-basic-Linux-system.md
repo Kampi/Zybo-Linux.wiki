@@ -19,7 +19,7 @@ to configure the build environment.
 ### Using the Tcl script
 1. Launch Vivado
 2. Open the Tcl Console and navigate to the Tcl directory
-3. Use `source ZyboLinux.tcl` in Tcl Console
+3. Use `source SimpleLinux.tcl` in Tcl Console
 ### From scratch
 1. Launch Vivado and create a new project. 
 2. Choose the `Zybo` or the `xc7z010clg400-1` as part.
