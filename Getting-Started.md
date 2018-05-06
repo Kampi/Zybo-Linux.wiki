@@ -12,7 +12,7 @@ The project folder contains all necessary build files for your own Zybo embedded
 $ source ./Build.sh
 ```
 
-an alias, called `Zynq_gcc`, is added to your `~/.bashrc`. This variable contains the path of the cross-compiler.     
+an alias, called `Zynq_gcc`, is added to your `~/.bashrc`. This alias contains the path of the cross-compiler.     
    
 1. Change the directory to the `Hello-World` example
 ```
