@@ -9,7 +9,7 @@ I recommend using [PuTTY](https://www.putty.org/) for headless using.
 The project folder contains all necessary build files for your own Zybo embedded Linux applications. After running the Build-Script with
 
 ```
-$ ./Build.sh
+$ source ./Build.sh
 ```
 
 an environment variable, called `Zynq`, is created. This variable contains the path of the cross-compiler.     
