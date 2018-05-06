@@ -66,7 +66,7 @@ $ cp build/uImage <SD-Card>/boot/uImage
 ```
 Now copy the root filesystem to the SD-Card
 ```
-$ tar -xvzf rootfs/core-image-minimal-dev.tar.gz -C <SD-Card>/root/
+$ tar -xvzf rootfs/Core-Image.tar.gz -C <SD-Card>/root/
 ```
 You also can use the `uEnv.txt` file to configure u-boot
 ```
