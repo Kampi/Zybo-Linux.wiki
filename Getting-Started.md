@@ -14,7 +14,7 @@ $ source ./Build.sh
 
 an alias, called `Zynq_gcc`, is added to your `~/.bashrc`. This alias contains the path of the cross-compiler.     
    
-1. Open a new shell and change the directory to the `Hello-World` example
+1. Open a new shell and change the directory to the `HelloWorld` example
 ```
 $ cd Software/HelloWorld
 ```
