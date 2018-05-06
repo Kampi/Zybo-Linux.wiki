@@ -8,12 +8,12 @@ Please use [these](https://github.com/Kampi/Zybo-Linux/wiki/Prepare-SD-Card) ins
 Navigate to `Zybo-Linux` and run
 ```
 $ sudo chmod +x Build.sh
-$ ./Build.sh -example
+$ source ./Build.sh -example
 ```
 or
 ```
 $ sudo chmod +x Build.sh
-$ ./Build.sh -ramdisk
+$ source ./Build.sh -ramdisk
 ```
 
 Please check if you have write permissions for the `root` and `boot` partition of your SD-Card.  
