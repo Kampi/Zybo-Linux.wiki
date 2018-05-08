@@ -32,6 +32,8 @@ root@Zybo:/# /home/root/HelloWorld
 Hello World from Zybo!
 ```
 
+## Use the compiler in Visual Studio Code
+
 ## Compile 'Hello-World' kernel module example
 
 TBD
