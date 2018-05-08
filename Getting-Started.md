@@ -12,7 +12,7 @@ The project folder contains all necessary build files for your own Zybo embedded
 $ source ./Build.sh
 ```
 
-an environment variable, called `Zynq_gcc`, is added to your `~/.profile`. This variable contains the path of the cross-compiler.     
+an environment variable, called `Zynq_gcc`, is added to your `~/.bashrc`. This variable contains the path of the cross-compiler.     
    
 1. Open a new shell and change the directory to the `HelloWorld` example
 ```
