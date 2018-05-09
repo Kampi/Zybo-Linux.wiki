@@ -52,13 +52,13 @@ $ $Zynq_gcc HelloWorld.c -o HelloWorld
 ```
 $ scp HelloWorld root@<IP>:/home/root
 ```
-4. Change to your Zybo and run the programm
+4. Change to your Zybo and run the program
 ```
 root@Zybo:/# /home/root/HelloWorld
 Hello World from Zybo!
 ```
 
-## Use the compiler in Visual Studio Code
+## Use it in Visual Studio Code
 
 ## Compile 'Hello-World' kernel module example
 
