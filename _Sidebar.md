@@ -10,6 +10,7 @@
    - [Build the boot files](https://github.com/Kampi/Zybo-Linux/wiki/Create-a-basic-Linux-system#build-the-boot-files)
    - [Booting up Linux](https://github.com/Kampi/Zybo-Linux/wiki/Create-a-basic-Linux-system#booting-up-linux)
 - ### [[Getting started]]
+   - [Generate SSH-Key for your Zybo](https://github.com/Kampi/Zybo-Linux/wiki/Getting-Started#generate-ssh-key-for-your-zybo)
    - [Compile 'Hello-World' example](https://github.com/Kampi/Zybo-Linux/wiki/Getting-Started#compile-hello-world-example)
    - [Compile 'Hello-World' kernel module example](https://github.com/Kampi/Zybo-Linux/wiki/Getting-Started#compile-hello-world-kernel-module-example)
 
