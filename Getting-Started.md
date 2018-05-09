@@ -4,7 +4,7 @@ If you boot the Linux system from the examples, you will have the following inte
 
 I recommend using [PuTTY](https://www.putty.org/) for headless using.
 
-## Generate SSH-Key for your Zybo
+## Generate an SSH-Key for your Zybo
 Use the following stepts to install a user-specific ssh key on your Zybo. If you do this you don´t have to use a passphrase anymore when using ssh, scp, etc. when you access the Zybo from your host pc.
 1. Open a terminal on your host pc
 2. Execute the following command to generate an ssh key for the current user
