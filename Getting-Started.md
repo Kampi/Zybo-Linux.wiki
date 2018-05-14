@@ -14,7 +14,7 @@ $ ssh-keygen -t rsa
 3. Type in your passphrase
 4. Copy the generated `id_rsa.pub` file to your Zybo
 ```
-$ scp ~/.ssh/id_rsa.pub root@192.168.178.150:/home/root
+$ scp ~/.ssh/id_rsa.pub root@<IP>:/home/root
 ```
 5. Open a terminal on your Zybo
 6. Create a new `~/.ssh` folder for the user root
