@@ -24,7 +24,7 @@ $ mkdir ~/.ssh
 ```
 7. Copy the content of the ssh-key to that folder and remove the used key file
 ```
-$ id_rsa.pub >> ~/.ssh/authorized_keys
+$ cat id_rsa.pub >> ~/.ssh/authorized_keys
 $ chmod 700 ~/.ssh/authorized_keys
 $ rm id_rsa.pub
 ```
