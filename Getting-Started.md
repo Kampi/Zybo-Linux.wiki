@@ -19,7 +19,6 @@ $ scp ~/.ssh/id_rsa.pub root@<IP>:/home/root
 5. Open a terminal on your Zybo
 6. Create a new `~/.ssh` folder for the user root
 ```
-$ cd /home/root
 $ mkdir ~/.ssh
 ```
 7. Copy the content of the ssh-key to that folder and remove the used key file
